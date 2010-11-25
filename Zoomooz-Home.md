@@ -1,3 +1,3 @@
 Welcome to the Zoomooz.js wiki!
 
-AnimatingBetweenComplexTransformations
+[[Animating between complex transforms]]
