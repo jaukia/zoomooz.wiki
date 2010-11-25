@@ -22,7 +22,7 @@ function affineTransform(m) {
     var sx = Math.sqrt(a*a+b*b);
     a = a/sx;
     b = b/sx;
-            
+
     var k = a*c+b*d;
     c -= a*k;
     d -= b*k;
@@ -40,7 +40,7 @@ function affineTransform(m) {
         sx = -sx;
         sy = -sy;
     }
-        
+
     var r = Math.atan2(b,a);
     return {"tx":tx, "ty":ty, "r":r, "k":Math.atan(k), "sx":sx, "sy":sy};
 }
