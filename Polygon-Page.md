@@ -14,6 +14,7 @@ Development version:
 **History**
 
 -Show multiple polygons
+
 -First demo "How to Cook Rice":  
 [http://jsfiddle.net/josepssv/7MMGy/4/show/](http://jsfiddle.net/josepssv/7MMGy/4/show/)
 
