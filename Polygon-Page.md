@@ -2,11 +2,13 @@
 
 Zoomooz and Raphael js 
 
-Developer version:  
-[http://jsfiddle.net/rpSMu/](http://jsfiddle.net/rpSMu/)
-
 Current demo "How to Cook Rice":  
 [http://jsfiddle.net/josepssv/7MMGy/show/](http://jsfiddle.net/josepssv/7MMGy/show/)
+
+Developer version:  
+[http://jsfiddle.net/rpSMu/1](http://jsfiddle.net/rpSMu/1)
+
+
 
 -------------
 **History**
