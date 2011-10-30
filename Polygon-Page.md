@@ -1,20 +1,22 @@
 ### Polygon Page Demo
 
-Zoomooz and Raphael js 
+Zoomooz and Raphael Js 
 
 Current demo "How to Cook Rice":  
 [http://jsfiddle.net/josepssv/7MMGy/show/](http://jsfiddle.net/josepssv/7MMGy/show/)
 
 Development version:  
-[http://jsfiddle.net/rpSMu/1](http://jsfiddle.net/rpSMu/1)
-
+For edit: 
+[http://jsfiddle.net/rpSMu/5/show](http://jsfiddle.net/rpSMu/5/show)
+Show
+[http://jsfiddle.net/rpSMu/5](http://jsfiddle.net/rpSMu/5)
 
 
 -------------
 **History**
+- Text: Html, Decoration: Raphael Js
+- Show multiple polygons
 
--Show multiple polygons
-
--First demo "How to Cook Rice":  
+- First demo "How to Cook Rice":  
 [http://jsfiddle.net/josepssv/7MMGy/4/show/](http://jsfiddle.net/josepssv/7MMGy/4/show/)
 
