@@ -7,9 +7,10 @@ Current demo "How to Cook Rice":
 
 Development version:  
 For edit: 
-[http://jsfiddle.net/rpSMu/5/show](http://jsfiddle.net/rpSMu/5/show)
+[http://jsfiddle.net/rpSMu/5/](http://jsfiddle.net/rpSMu/5/)
+
 Show
-[http://jsfiddle.net/rpSMu/5](http://jsfiddle.net/rpSMu/5)
+[http://jsfiddle.net/rpSMu/5/show](http://jsfiddle.net/rpSMu/5/show)
 
 
 -------------
