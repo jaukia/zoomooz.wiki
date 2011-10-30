@@ -1,4 +1,4 @@
-### Polygon Page Demo
+### PolyPage Demo
 
 Zoomooz and Raphael Js 
 
@@ -15,7 +15,9 @@ Show
 
 -------------
 **History**
+
 - Text: Html, Decoration: Raphael Js
+
 - Show multiple polygons
 
 - First demo "How to Cook Rice":  
